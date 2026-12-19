@@ -1,1 +1,6 @@
 # StudyMate
+StudyMate is an AI Powered Study Assistant. It is a RAG based study app that helps students learn from their own PDFs.
+A student can upload a PDF like notes, textbook, or research paper. After uploading, the student can ask questions from that PDF. The app will answer with the page number citation. The student can also get an auto summary of the PDF. The app can generate a quiz automatically from the PDF. And it will track the learning progress of the student.
+For this project, the language used is Python. The frontend is made with Streamlit. LangChain is used for the RAG framework. Sentence Transformers or Gemini Embeddings are used for embeddings. FAISS is used as the vector database. Google Gemini or OpenAI is used as the LLM. And SQLite or JSON is used for storage.
+The app works like this. First the user uploads a PDF in the interface. Then the text is extracted from the PDF and split into small chunks. Those chunks are converted into embeddings and stored in FAISS. When the user asks a question, the relevant chunks are retrieved. Then the LLM answers only from the PDF with page citation.
+To run this app, first install the requirements, then run the app.py file with Streamlit.
